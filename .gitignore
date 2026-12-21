@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 模型第一次執行會自動下載
+**/models/*.task
+
+# 測試照片與輸出結果
+**/test_images/*.jpg
+**/test_images/*.png
+**/results/
+
+# 錄下來的影片
+*.mp4
+
+# 系統檔
+.DS_Store
+Thumbs.db
